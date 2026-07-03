@@ -57,6 +57,3 @@ Update the images inside the `assets` folder or change the image paths in `index
 ## Author
 
 Developed by **Nobonita Saha Niha**
-
-```
-```
